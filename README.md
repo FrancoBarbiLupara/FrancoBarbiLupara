@@ -1,7 +1,7 @@
 
 ![alt text](https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/tumblr_ec83592b444ce2bd3b6696135bfab6ee_8138173c_640.png?raw=true)
  ‎ ‎ ‎
-‎ <p align = "center"> ‎‎⋆.˚⊹ ╰even if im a friendly person PLEASE. Chat or INTERACT with me before sending a requestノ ✧˚⊹.
+‎ <p align = "center"> ‎‎⋆.˚⊹ ╰I am a friendly person but PLEASE Chat or INTERACT with me before sending a friend requestノ ✧˚⊹.
 <br/> ‎‎⋆
 
 <img src="https://64.media.tumblr.com/15d2f7069ff551c7802c5e8e82bebad5/0c217c3dc15a98c8-83/s540x810/a881d007ae13faddb50ff26b9300e084f0f99c68.pnj" width="259" align="left" />  
