@@ -8,7 +8,8 @@
  
  ‎<img width="26" height="21" alt="wing" src="https://files.catbox.moe/judt82.gif" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=CC85FF&center=true&vCenter=true&width=200&height=25&lines=About+ME+!!!" alt="Typing SVG" /></a>
 
- <img src="https://files.catbox.moe/m3qwdl.png" width="285" align="left">
+ <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Franco_Bunnykiss.png?raw=true" width="285" align="left">
+
 
 <table>
   <tr>
