@@ -1,7 +1,7 @@
 
 ![BANNER](https://files.catbox.moe/npw768.png)
 
-‎ <p align = "center"> ⋆‎
+‎ <p align = "center">⋆‎
  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎ <p align = "center">  ‎⋆‎![e](https://github.com/user-attachments/assets/29659fc1-7de9-4873-99ad-d2f6ec2c3072)
 ₊˚⊹ᰔ‎  ‎[STRAW](https://3zm.straw.page)/[art](https://plart.straw.page)✧˖.   ![image](https://github.com/user-attachments/assets/898dd066-41d6-4868-af0c-0938751d5a13) 
  ‎ ‎ ⋆‎
