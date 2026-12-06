@@ -1,48 +1,12 @@
 
-![m](https://files.catbox.moe/bzn5sx.png)
-‎<p align = "center"> ![stamp](https://64.media.tumblr.com/e88d26df03bd91e8e5067a3b3fff4bef/842a0f101848943a-2d/s100x200/48f8099db1f4addecc893c8c243e798aa7506023.gifv) ![davde](https://64.media.tumblr.com/3e8f02247cc47ee5379241eeee571d01/450369c397364001-6e/s100x200/a8d654c21f511a7ccaaf919e0c01c9baa5d37758.gifv)![idk](https://64.media.tumblr.com/d08a347e3c4b928f8305984f36efe702/69fed47ada12fa7d-63/s100x200/dcde1a4df55c11cc2be57adc4d7d9c81201f950d.pnj) ![stmp](https://files.catbox.moe/m99h2f.gif)  ![jker](https://64.media.tumblr.com/61736f444056c1c2636ff5a8721061d4/f9ec8341c0141363-a8/s250x400/afa505b2f06d8b99f5274e011f0924667596cee3.gifv)  ![stamp](https://64.media.tumblr.com/7c9860b1282722d10ebcc4be0b7ee258/36d623f9e17bb766-fe/s250x400/c2ebf3bc5ac702c79a8d421d86b4eb7222461f85.gifv) </p>
+![BANNER](https://files.catbox.moe/npw768.png)
 
- ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ⋆‎ ![image](https://github.com/user-attachments/assets/dcddd151-6932-42bb-a201-4e7a62fd1418) ⋆⭒˚.⋆[GUN](https://guns.lol/pzm3)Z ‎✶⋆.˚![image](https://github.com/user-attachments/assets/c156bf0d-56ce-4a25-8e89-3fc4b19e582d)
- ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ⋆‎   ![image](https://github.com/user-attachments/assets/d28812e8-ddab-4094-b6b1-657c7e53a8f3)
-    ₊ ⊹*[ATA](https://pzuma.atabook.org/)b[oo](https://rentry.co/MOIP)k* ✧ ˖![image](https://github.com/user-attachments/assets/4976e1f7-2758-48dd-9e13-4ee64b676636)
-‎ ⋆‎
- ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎⋆‎![e](https://github.com/user-attachments/assets/29659fc1-7de9-4873-99ad-d2f6ec2c3072)
+‎ <p align = "center"> ⋆‎
+ ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎ <p align = "center">  ‎⋆‎![e](https://github.com/user-attachments/assets/29659fc1-7de9-4873-99ad-d2f6ec2c3072)
 ₊˚⊹ᰔ‎  ‎[STRAW](https://3zm.straw.page)/[art](https://plart.straw.page)✧˖.   ![image](https://github.com/user-attachments/assets/898dd066-41d6-4868-af0c-0938751d5a13) 
  ‎ ‎ ⋆‎
 ‎ <p align = "center"> ‎‎⋆.˚⊹ ╰even if im a friendly person PLEASE. Chat or INTERACT with me before sending a requestノ ✧˚⊹.
 
-‎ ‎‎ ‎‎ ‎  ‎ ‎‎ ‎  ‎ ‎‎  ‎![1e](https://github.com/user-attachments/assets/40411a25-93fc-4fc2-9325-caebf7d04122)
-‎![2e](https://github.com/user-attachments/assets/2cc519be-2d19-4b6b-a7a8-185adb125ee4)
-![4e](https://github.com/user-attachments/assets/c900cbe7-3104-471e-8b20-40480a58ad30)
-![5e](https://github.com/user-attachments/assets/e82f6f93-1353-44f6-afa8-7ec1afddf80e)
-
-‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎‎ ‎⋆‎ ‎ ‎ ‎ ‎‎ ‎ ‎.‎⋆‎ ‎ ‎‎ ‎ ⋆‎ ![image](https://github.com/user-attachments/assets/513d69a5-073c-4ac4-b0ae-44385549beca)
-![VIEWC](https://komarev.com/ghpvc/?username=your-Pl4zum8tic-n2gare&color=blueviolet&style=plastic&label=Mon+Cheri)‎ ‎![image](https://github.com/user-attachments/assets/4197dd62-48fb-4553-b26b-22242878fa3f)
- ‎ ‎ ⋆‎ ‎‎. ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ⋆‎
-![BANNER](https://files.catbox.moe/npw768.png)
-
-
-
-  
- *  ‎![image](https://github.com/user-attachments/assets/82424994-5acb-41db-9f2b-ed96a4904eb8)
-.⋆ ![q](https://64.media.tumblr.com/deaa53d71da208579cc49818bd57e341/f9b3b56c063ceacf-02/s75x75_c1/84ac029ba615f4b8cd007c975c50a861cbdff9c5.gifv)![cher](https://github.com/user-attachments/assets/8c409548-0673-42a5-99a4-223778c37a29)
- ![q](https://64.media.tumblr.com/9f49feef35455dc4964f7b151664f1ee/f9b3b56c063ceacf-ec/s75x75_c1/61e5abda9185ecdcfca9a68191fade1d6dee82d8.gifv)
-.![fr](https://64.media.tumblr.com/fd171817e140dc12203108701b9f9e76/tumblr_inline_p7j3agxRdr1qgg3e5_75sq.gifv)⋆.
-![p](https://64.media.tumblr.com/be19199cafbb3a4dd51acd085cd34a6b/3681942004ce372b-d0/s75x75_c1/05d852ce8155b4e198c33985068cf664130bc6fa.gifv)
-![l](https://64.media.tumblr.com/a414b5fb8f78296f678944d17a8e6920/3681942004ce372b-d7/s75x75_c1/72685f5f2debf8c73bd461cbfcb46be3b97ea879.gifv)
-![z](https://64.media.tumblr.com/8f28e46f55260a99e0674220896193dd/3681942004ce372b-2a/s75x75_c1/abc9d4c91d13c9ebd9d355428a80ef56f1d1c422.gifv)
-![m](https://github.com/user-attachments/assets/f14f73e2-e44a-4f47-b0eb-f4fdc209a370)
-![i](https://github.com/user-attachments/assets/d996358a-1a78-4cc6-bac4-97900b239e71)
-![c](https://64.media.tumblr.com/63b3f70c872570ad1caf8bfbb34fe1cf/3681942004ce372b-6d/s75x75_c1/90f9ad057a5d811f779c55b36b9e02642c596604.gifv)
- ⋆‎‎ ![m](https://64.media.tumblr.com/25374c9605b552debd8a2b7c835c4ff5/4e08b7f591629216-e8/s75x75_c1/672dee34f3ddfafc71a465ebd1009ac052d7c8fd.gifv)‎‎  ‎‎ ✧‎‎  ‎‎  ‎ ⋆        . ‎ ‎![image](https://github.com/user-attachments/assets/229c4178-9ca3-4a1f-858f-644d7257eccb)
-‎  .‎‎  ‎ ⋆‎ ‎✧‎   ‎⋆![image](https://github.com/user-attachments/assets/c860b32f-07dc-4205-9be4-420a41fcfb45)
-‎ .‎   ‎⋆.‎ ‎‎ ‎ ✧‎ ‎ ⋆‎![image](https://files.catbox.moe/1sin4n.gif)‎ ‎‎  ✧  ‎‎ ⋆  ‎‎ .‎![image](https://files.catbox.moe/3979zi.gif)
-‎⋆‎  ‎ ‎‎‎ ‎ ⋆![image](https://64.media.tumblr.com/8ebf0eeea7cd54dd22632f14d0a1c8ef/6df878abaca75156-a3/s75x75_c1/85f61f2f7f7acbdfaa586ab63f1f4197237d43e1.gifv)
-‎ ⋆.‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎![Hi](https://files.catbox.moe/s7wb07.png)
- ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎  ‎ ‎ ‎‎ ‎ ‎  ‎ ‎ ‎‎  ‎ ‎  ‎  ‎ ⋆.![m](https://files.catbox.moe/s4xoz8.gif) ![ace](https://github.com/user-attachments/assets/9e456ecc-ca7b-4d9a-a0d7-0a37800460bc)
- [![flagace](https://files.catbox.moe/11k7nc.png)](https://lgbtqia.wiki/wiki/Demian)   [‎‎‎‎![info](https://64.media.tumblr.com/26486c4c06489653d20c7685d9f81a71/ac0ed779dcf60773-b4/s75x75_c1/18ea9709268666c96adb5d580cb27ab8c622359b.gifv)‎‎](https://rentry.co/BIGPLA) [![gendflag](https://github.com/user-attachments/assets/7e46a9fa-2705-4c97-a577-2b162c181576)](https://lgbtqia.wiki/wiki/Gender_Apathetic)
- ![masc](https://github.com/user-attachments/assets/2a48ff0d-a911-4cb2-a3e3-326e313a3a5b)
-  ![m](https://biscuit.crd.co/assets/images/gallery03/89df5c45.gif?v=532faf5f).⋆</p>
  <img src="https://files.catbox.moe/m3qwdl.png" width="285" align="left">
 
 <table>
@@ -74,10 +38,6 @@
  
  ‎<img width="26" height="21" alt="wing" src="https://files.catbox.moe/judt82.gif" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=CC85FF&center=true&vCenter=true&width=200&height=25&lines=About+ME+!!!" alt="Typing SVG" /></a>
   <table>
-
- 
-![h](https://64.media.tumblr.com/53e33d9b6cd2f88c90eca6cb645b5e67/9bdf0c3f87bb564a-b6/s250x400/b8338d4123f8ce6ea167f6378d5fa95fffb0c1f6.gifv) ![h](https://64.media.tumblr.com/a147b3e9db9b29c154e019e66a0be9cb/9bdf0c3f87bb564a-e4/s250x400/1669d06fb2b569dcf97627ac8d337c14d9153dcf.gifv) ![h](https://64.media.tumblr.com/99128e87237bd00fa29e63e27a7982b0/b18aff3ce9323114-02/s250x400/55856f10de48186b40916292d19e96ff142c5c29.gifv)![h](https://64.media.tumblr.com/8aa1ebc7c34b448185602332b7f9e99b/9bdf0c3f87bb564a-7d/s250x400/858b5b73c2d7548dbb13d4671c957bb709e75f84.gifv) ![h](https://64.media.tumblr.com/6008c65215a1d1fd3dece234bdb4d163/9bdf0c3f87bb564a-cb/s250x400/88783629043da514e3a20dc8c0560ddb03261b77.gifv)
-
 
 ![BANENR](https://files.catbox.moe/xi8itx.png)
 
