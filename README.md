@@ -1,5 +1,6 @@
-
-![alt text](https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/tumblr_ec83592b444ce2bd3b6696135bfab6ee_8138173c_640.png?raw=true)
+<p align="center">
+  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/tumblr_ec83592b444ce2bd3b6696135bfab6ee_8138173c_640.png?raw=true" alt="bunny divider" />
+</p>
  ‎ ‎ ‎
 ‎ <p align = "center"> ‎‎⋆.˚⊹ ╰I am a friendly person but PLEASE Chat or INTERACT with me before sending a friend requestノ ✧˚⊹.
 <br/> ‎‎⋆
