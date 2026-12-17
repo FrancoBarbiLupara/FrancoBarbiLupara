@@ -16,19 +16,19 @@
     <th>
  <img width="345" height="59" alt="image" src="https://files.catbox.moe/iv0lu9.gif" />
       <div align="left">
-      <img src="https://tomomi.neocities.org/pixeles2/345.gif">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
    $\color{purple}{\textsf{name: Andy, Franco}}$ <br>
-      <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+      <img src="https://media.discordapp.net/attachments/1205069339451990086/1212600407667376188/Untitled490_20240220135752.png?ex=6b254f62&is=6b23fde2&hm=a996ddf8cfada93e9910ec3f4499d376f91eb0b26d4733fe582e97a8ce1ec2e9&format=webp&quality=lossless&width=1024&height=1024" width="28" align="absmiddle">
     $\color{#89CFF0}{\textsf{often offtab! free 2 c+h or hide even with others}}$ <br>
-      <img src="https://64.media.tumblr.com/7239b800884d74fdeb6745c3f5b31e05/cbf45af389954474-de/s75x75_c1/dcd129e298bd7eb92aefb72740cdd849d1b39e2d.gifv">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{multiple styles idrc if u take inspo/colorpick}}$ <br>
-      <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{#89CFF0}{\textsf{free 2 whisper! delayed replys, i like talktive lads!}}$ <br>
-      <img src="https://64.media.tumblr.com/4d9b508ae813fe35fe4f6acfba69d4d0/3ebc7aa84564ec79-70/s75x75_c1/437c7d564e7a13daa0b9e572c191e4ad851fba5f.gifv">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{intrest: politics, bands, psychology! chat abt it!}}$ <br>
-      <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+     <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{#89CFF0}{\textsf{sometimes forgetful. just remind me n be paient}}$ <br>
-      <img src="https://tomomi.neocities.org/pixeles2/345.gif">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{sharing: opnions,ideas,concepts is intruging to me}}$ <br>
       </div>
 
@@ -39,11 +39,13 @@
 
   <table>
 
-<br/> ‎
-![line](https://files.catbox.moe/a9wurs.png) ‎ 
-<br/> ‎‎  
- 
-<img src="https://files.catbox.moe/7452sb.gif" /> <img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&align=left&duration=1&pause=5000&color=CC85FF&center=true&vCenter=true&width=200&height=25&lines=Do+Not+Interact" alt="Typing SVG" /></a>
+<br/>
+<p align="center">
+  <img src="https://64.media.tumblr.com/8c9ca533063966fa3116c8d00b212992/f19682c307dcbe76-47/s2048x3072/3ff458cf920698e364e9aa4942f01443ecaf567d.pnj" width="900" alt="line">
+</p>
+<br/>
+  
+ ‎<img width="26" height="21" alt="Bunny" src="https://64.media.tumblr.com/b04f945cdacdf7665a08dac85b4c4814/77eabd6022b5fdbc-69/s500x750/b869237f4ab8e65e1e6f45393263790aff08711f.gifv" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=89CFF0&center=true&vCenter=true&width=200&height=25&lines=Do+Not+Interact" alt="Typing SVG" /></a>
 
 <table align="left">
 <tr>
@@ -78,10 +80,9 @@
 
 
 
-![bottom](https://files.catbox.moe/zkqldn.png)
-
-
-<video controls="" autoplay="" name="media">
-    <source src="https://user.github.io/project/audio/sound.mp3" type="audio/mp3">
-</video>
+<br/>
+<p align="center">
+  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/9D448884-89C6-4783-B3B4-9C0A477FCB59.jpg?raw=true" width="700" height="300" alt="line">
+</p>
+<br/>
 
