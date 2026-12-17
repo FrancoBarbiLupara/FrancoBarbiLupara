@@ -5,9 +5,8 @@
 ‎ <p align = "center"> ‎‎⋆.˚⊹ ╰I am a friendly person but PLEASE Chat or INTERACT with me before sending a friend requestノ ✧˚⊹.
 <br/> ‎‎⋆
 
-<img src="https://64.media.tumblr.com/15d2f7069ff551c7802c5e8e82bebad5/0c217c3dc15a98c8-83/s540x810/a881d007ae13faddb50ff26b9300e084f0f99c68.pnj" width="259" align="left" />  
  
- ‎<img width="26" height="21" alt="wing" src="https://files.catbox.moe/judt82.gif" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=CC85FF&center=true&vCenter=true&width=200&height=25&lines=About+ME+!!!" alt="Typing SVG" /></a>
+ ‎<img width="26" height="21" alt="Bunny" src="https://64.media.tumblr.com/b04f945cdacdf7665a08dac85b4c4814/77eabd6022b5fdbc-69/s500x750/b869237f4ab8e65e1e6f45393263790aff08711f.gifv" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=89CFF0&center=true&vCenter=true&width=200&height=25&lines=About+me+!" alt="Typing SVG" /></a>
 
  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Franco_Bunnykiss.png?raw=true" width="285" align="left">
 
