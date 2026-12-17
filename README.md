@@ -41,40 +41,42 @@
 
 <br/> ‎
 ![line](https://files.catbox.moe/a9wurs.png) ‎ 
-<br/> ‎‎
-
- <img src="https://64.media.tumblr.com/15d2f7069ff551c7802c5e8e82bebad5/0c217c3dc15a98c8-83/s540x810/a881d007ae13faddb50ff26b9300e084f0f99c68.pnj" width="259" align="left" />  
+<br/> ‎‎  
  
 <img src="https://files.catbox.moe/7452sb.gif" /> <img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&align=left&duration=1&pause=5000&color=CC85FF&center=true&vCenter=true&width=200&height=25&lines=Do+Not+Interact" alt="Typing SVG" /></a>
 
-
-  <img src="https://files.catbox.moe/cqxdh8.png" width="300" align="right">
-
-  <table>
-  <tr>
-  <th>
-      <img width="345" height="59" alt="image" src="https://files.catbox.moe/iv0lu9.gif" />
-      <div align="left">
-      <img src="https://tomomi.neocities.org/pixeles2/345.gif">
-   $\color{blueviolet}{\textsf{darkshipper,lolicon, irl gore enjoyers...}}$ <br> 
-     <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+<table align="left">
+<tr>
+<th>
+  <img width="345" height="59" alt="image" src="https://catbox.moe" />
+  <div align="left">
+    <img src="https://neocities.org">
+    $\color{blueviolet}{\textsf{darkshipper,lolicon, irl gore enjoyers...}}$ <br>
+    <img src="https://tumblr.com">
     $\color{purple}{\textsf{no age limit but over 19 iwc dont act scary}}$ <br>
-      <img src="https://64.media.tumblr.com/7239b800884d74fdeb6745c3f5b31e05/cbf45af389954474-de/s75x75_c1/dcd129e298bd7eb92aefb72740cdd849d1b39e2d.gifv">
+    <img src="https://tumblr.com">
     $\color{blueviolet}{\textsf{using AI for creative use, ai-artists,poets,etc}}$ <br>
-      <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+    <img src="https://tumblr.com">
     $\color{purple}{\textsf{support To n@zi preds, necro, zoo, rape, or incest}}$ <br>
-      <img src="https://64.media.tumblr.com/4d9b508ae813fe35fe4f6acfba69d4d0/3ebc7aa84564ec79-70/s75x75_c1/437c7d564e7a13daa0b9e572c191e4ad851fba5f.gifv">
+    <img src="https://tumblr.com">
     $\color{blueviolet}{\textsf{toxic or encouraging harassment 4 what ppl do}}$ <br>
-      <img src="https://64.media.tumblr.com/79bfa04cb117b531deef955a812d254f/ba93378786db679e-f8/s75x75_c1/58c9e546b1283d740a915308e1f7cbcb4c9fd73e.gifv">
+    <img src="https://tumblr.com">
     $\color{purple}{\textsf{quick to judge / short tempers iwc sobsob...}}$ <br>
-      <img src="https://tomomi.neocities.org/pixeles2/345.gif">
+    <img src="https://neocities.org">
     $\color{blueviolet}{\textsf{those people that are a little too serious. iwc..}}$ <br>
-      </div>
-   
- <img src="https://64.media.tumblr.com/a593ae3d0bd01d85e0865ef8443b690a/0c217c3dc15a98c8-86/s540x810/89e23b651ea211f37dc0ac73c396bbc173a0e18c.pnj" width="380" />
-   <br>
-    </th>
-     </table>
+  </div>
+
+  <img src="https://tumblr.com" width="380" />
+  <br>
+</th>
+</tr>
+</table>
+
+  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/pfp%20Franco%20github.png?raw=true" width="300">
+
+<br clear="all">
+
+
 
 ![bottom](https://files.catbox.moe/zkqldn.png)
 
