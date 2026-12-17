@@ -14,26 +14,26 @@
 <table>
   <tr>
     <th>
- <img width="345" height="59" alt="image" src="https://files.catbox.moe/iv0lu9.gif" />
+ <img width="345" height="59" alt="image" src="https://64.media.tumblr.com/b289c550598a0c1a3beaeaee567fa954/0cd04920a2750a4e-35/s2048x3072/c88cab6bd7ca0f1af5d55e87f6c97ec79e1650b8.pnj" />
       <div align="left">
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
    $\color{purple}{\textsf{name: Andy, Franco}}$ <br>
-      <img src="https://media.discordapp.net/attachments/1205069339451990086/1212600407667376188/Untitled490_20240220135752.png?ex=6b254f62&is=6b23fde2&hm=a996ddf8cfada93e9910ec3f4499d376f91eb0b26d4733fe582e97a8ce1ec2e9&format=webp&quality=lossless&width=1024&height=1024" width="28" align="absmiddle">
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
     $\color{#89CFF0}{\textsf{often offtab! free 2 c+h or hide even with others}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{multiple styles idrc if u take inspo/colorpick}}$ <br>
-      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
     $\color{#89CFF0}{\textsf{free 2 whisper! delayed replys, i like talktive lads!}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{intrest: politics, bands, psychology! chat abt it!}}$ <br>
-     <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
     $\color{#89CFF0}{\textsf{sometimes forgetful. just remind me n be paient}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
     $\color{purple}{\textsf{sharing: opnions,ideas,concepts is intruging to me}}$ <br>
       </div>
 
-![m](https://64.media.tumblr.com/57334b94abb6f31a89048553197d53fb/0c217c3dc15a98c8-6a/s400x600/b5187e7ede98058319fff69904556f76e8b96aa4.pnj)
-    </th>
+  <img src="https://64.media.tumblr.com/6a682c31d43b19eaca4c5d8ee3c17493/043e76ccdeee7b0a-51/s1280x1920/83990d2c253092f5be2c4e0ea27fdafb76418139.gifv" width="380" />
+  <br>
    
 </table>
 
@@ -50,23 +50,23 @@
 <table align="left">
 <tr>
 <th>
-  <img width="345" height="59" alt="image" src="https://catbox.moe" />
-  <div align="left">
-    <img src="https://neocities.org">
-    $\color{blueviolet}{\textsf{darkshipper,lolicon, irl gore enjoyers...}}$ <br>
-    <img src="https://tumblr.com">
-    $\color{purple}{\textsf{no age limit but over 19 iwc dont act scary}}$ <br>
-    <img src="https://tumblr.com">
-    $\color{blueviolet}{\textsf{using AI for creative use, ai-artists,poets,etc}}$ <br>
-    <img src="https://tumblr.com">
-    $\color{purple}{\textsf{support To n@zi preds, necro, zoo, rape, or incest}}$ <br>
-    <img src="https://tumblr.com">
-    $\color{blueviolet}{\textsf{toxic or encouraging harassment 4 what ppl do}}$ <br>
-    <img src="https://tumblr.com">
-    $\color{purple}{\textsf{quick to judge / short tempers iwc sobsob...}}$ <br>
-    <img src="https://neocities.org">
-    $\color{blueviolet}{\textsf{those people that are a little too serious. iwc..}}$ <br>
-  </div>
+ <img width="345" height="59" alt="image" src="https://64.media.tumblr.com/b289c550598a0c1a3beaeaee567fa954/0cd04920a2750a4e-35/s2048x3072/c88cab6bd7ca0f1af5d55e87f6c97ec79e1650b8.pnj" />
+      <div align="left">
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+   $\color{purple}{\textsf{name: Andy, Franco}}$ <br>
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
+    $\color{#89CFF0}{\textsf{often offtab! free 2 c+h or hide even with others}}$ <br>
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+    $\color{purple}{\textsf{multiple styles idrc if u take inspo/colorpick}}$ <br>
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
+    $\color{#89CFF0}{\textsf{free 2 whisper! delayed replys, i like talktive lads!}}$ <br>
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+    $\color{purple}{\textsf{intrest: politics, bands, psychology! chat abt it!}}$ <br>
+      <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
+    $\color{#89CFF0}{\textsf{sometimes forgetful. just remind me n be paient}}$ <br>
+      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
+    $\color{purple}{\textsf{sharing: opnions,ideas,concepts is intruging to me}}$ <br>
+      </div>
 
   <img src="https://tumblr.com" width="380" />
   <br>
