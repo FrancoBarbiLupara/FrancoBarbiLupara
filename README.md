@@ -17,19 +17,19 @@
  <img width="345" height="59" alt="image" src="https://64.media.tumblr.com/b289c550598a0c1a3beaeaee567fa954/0cd04920a2750a4e-35/s2048x3072/c88cab6bd7ca0f1af5d55e87f6c97ec79e1650b8.pnj" />
       <div align="left">
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-   $\color{purple}{\textsf{name: Andy, Franco}}$ <br>
+   $\color{purple}{\textsf{Name: Andy, Franco.}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{often offtab! free 2 c+h or hide even with others}}$ <br>
+    $\color{#89CFF0}{\textsf{Often offtab, free 2 whisper!}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{multiple styles idrc if u take inspo/colorpick}}$ <br>
+    $\color{purple}{\textsf{Fandoms: Outlast, Ghost, PPT, BTD, TFC and big etc!}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{free 2 whisper! delayed replys, i like talktive lads!}}$ <br>
+    $\color{#89CFF0}{\textsf{I like dark media but not all of it, please don't put all pleople in the same bag.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{intrest: politics, bands, psychology! chat abt it!}}$ <br>
+    $\color{purple}{\textsf{If u dislike a fandom I'm into simply DNI or Block and move on.}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{sometimes forgetful. just remind me n be paient}}$ <br>
+    $\color{#89CFF0}{\textsf{Please DNC, but I'm ok with inspiration.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{sharing: opnions,ideas,concepts is intruging to me}}$ <br>
+    $\color{purple}{\textsf{Mostly sitting at spawn with friends.}}$ <br>
       </div>
 
   <img src="https://64.media.tumblr.com/6a682c31d43b19eaca4c5d8ee3c17493/043e76ccdeee7b0a-51/s1280x1920/83990d2c253092f5be2c4e0ea27fdafb76418139.gifv" width="380" />
@@ -53,19 +53,17 @@
  <img width="345" height="59" alt="image" src="https://64.media.tumblr.com/b289c550598a0c1a3beaeaee567fa954/0cd04920a2750a4e-35/s2048x3072/c88cab6bd7ca0f1af5d55e87f6c97ec79e1650b8.pnj" />
       <div align="left">
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-   $\color{purple}{\textsf{Name: Andy, Franco}}$ <br>
+   $\color{purple}{\textsf{Incest, pedophilia, lolicon...}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{often offtab drawing or gaming but I'm ok to C+H as long as you don't fully cover me}}$ <br>
+    $\color{#89CFF0}{\textsf{MDNI. If u're a minor in +18 spaces, get out.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{}}$ <br>
+    $\color{purple}{\textsf{"Ai artist" or/and Ai bros, DNI and don't use my art}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{free 2 whisper! delayed replys, i like talktive lads!}}$ <br>
+    $\color{#89CFF0}{\textsf{Outlast fans that harass others for dark media. OUTLAST IS DARK MEDIA}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{intrest: politics, bands, psychology! chat abt it!}}$ <br>
+    $\color{purple}{\textsf{Harassers, toxic or encouraging such behaviors}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{sometimes forgetful. just remind me n be paient}}$ <br>
-      <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{sharing: opnions,ideas,concepts is intruging to me}}$ <br>
+    $\color{#89CFF0}{\textsf{I'll block incest, rape, zoo, necro or preds surpporters}}$ <br>
       </div>
 
   <img src="https://64.media.tumblr.com/120c1a152386c4037f777a09b66543f7/5eb9dd4c5f355472-d6/s2048x3072/44717b990b0259a0a792faa5fe4c3dd059fd80a0.pnj" width="380" />
@@ -82,7 +80,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/9D448884-89C6-4783-B3B4-9C0A477FCB59.jpg?raw=true" width="700" height="300" alt="line">
+  <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/9D448884-89C6-4783-B3B4-9C0A477FCB59.jpg?raw=true" width="700" height="400" alt="line">
 </p>
 <br/>
 
