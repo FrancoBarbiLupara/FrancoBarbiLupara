@@ -8,7 +8,7 @@
  
  ‎<img width="26" height="21" alt="Bunny" src="https://64.media.tumblr.com/b04f945cdacdf7665a08dac85b4c4814/77eabd6022b5fdbc-69/s500x750/b869237f4ab8e65e1e6f45393263790aff08711f.gifv" /> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Manufacturing+Consent&size=30&duration=1&pause=5000&color=89CFF0&center=true&vCenter=true&width=200&height=25&lines=About+me+!" alt="Typing SVG" /></a>
 
- <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Franco_Bunnykiss.png?raw=true" width="285" align="left">
+ <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Franco%20doll.png?raw=true" width="285" align="left">
 
 
 <table>
