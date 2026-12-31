@@ -19,9 +19,9 @@
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
    $\color{purple}{\textsf{Name: Andy, Franco.}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
-    $\color{#89CFF0}{\textsf{Often offtab, free 2 whisper!}}$ <br>
+    $\color{#89CFF0}{\textsf{He / Him, trans masc.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{Fandoms: Outlast, Ghost, PPT, BTD, TFC and big etc!}}$ <br>
+    $\color{purple}{\textsf{Fandoms: Outlast, Ghost B.C., PPT, BTD, TFC, Marvel and big etc!}}$ <br>
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
     $\color{#89CFF0}{\textsf{I like dark media but not all of it, please don't put all pleople in the same bag.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
@@ -29,7 +29,7 @@
       <img src="https://github.com/FrancoBarbiLupara/FrancoBarbiLupara/blob/README.md/Untitled490_20240220135752.png?raw=true" width="25" align="absmiddle">
     $\color{#89CFF0}{\textsf{Please DNC, but I'm ok with inspiration.}}$ <br>
       <img src="https://64.media.tumblr.com/40e44d0f0c49375116bc9cae731f8864/ed85e117aaafde77-fd/s2048x3072/587541446615d7a68726726185f9e25d4de5ce3d.pnj" width="28" align="absmiddle">
-    $\color{purple}{\textsf{Mostly sitting at spawn with friends.}}$ <br>
+    $\color{purple}{\textsf{Mostly sitting at spawn with friends. Often offtab, free 2 whisper!}}$ <br>
       </div>
 
   <img src="https://64.media.tumblr.com/6a682c31d43b19eaca4c5d8ee3c17493/043e76ccdeee7b0a-51/s1280x1920/83990d2c253092f5be2c4e0ea27fdafb76418139.gifv" width="380" />
